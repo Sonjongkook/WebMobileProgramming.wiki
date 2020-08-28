@@ -1,6 +1,6 @@
 
 ***
-WEB ICP_1************
+WEB ICP_1
 ***
 
 1. Show that you have WebStorm installed on your machine
