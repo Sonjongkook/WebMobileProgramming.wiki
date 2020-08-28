@@ -1,4 +1,7 @@
-WEB ICP_1
+
+***
+WEB ICP_1************
+***
 
 1. Show that you have WebStorm installed on your machine
 
@@ -35,3 +38,4 @@ WEB ICP_1
 10.Sync both local repositories with the source and documentation folders with the remote repository
 
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/ICP_Branch/Documentation/10.Sync%20both%20local%20repositories%20and%20remote%20respositories.PNG)
+***
