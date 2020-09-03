@@ -4,6 +4,7 @@ WEB ICP_1
 ***
 
 1. Show that you have WebStorm installed on your machine
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Documentation/1.installation.PNG)
 
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/ICP_Branch/Documentation/1.installation.PNG)
 
