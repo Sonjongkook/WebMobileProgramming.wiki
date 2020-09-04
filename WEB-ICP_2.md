@@ -48,6 +48,7 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_2/Documentation/Images.PNG)
 ### Output:
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_2/Documentation/Output-images.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_2/Documentation/Output-ImageNewtab.PNG)
 
 ## Any relevant video/YouTube video. The video should have controls like play, pause:
 ### Code: 
