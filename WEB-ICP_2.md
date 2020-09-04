@@ -94,5 +94,6 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_2/Documentation/Output-grid.PNG)
 
 
+Youtube Video
 
-
+https://www.youtube.com/watch?v=cigZywCthik&t=4s
