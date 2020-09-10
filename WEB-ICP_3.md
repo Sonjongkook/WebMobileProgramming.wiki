@@ -71,3 +71,9 @@ Finally, Use conditions to compare user selection with computer selection and in
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_3/Doumentation/9.Output2.PNG)
 
 **Output When width is less than 576 px**
+
+***
+## Youtube Video
+***
+
+[Youtube_Video_Link](https://www.youtube.com/watch?v=IVn1JXurtcg)
