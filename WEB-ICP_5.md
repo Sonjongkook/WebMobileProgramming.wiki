@@ -21,9 +21,9 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 
 
 ### Workflow
-1. Giving event listener on onmouseover, onmouseout events for below images.
-2. If mouse is on one of the image, then #iamge's background and inner text will be changed following mouse on image attribute.
-3. If mouse is out of the image, then #image's background and inner text will be initialized.
+1. Make a todo list with formmodule.
+2. Make countdown timer getting value from form
+3. We can easily add a task by submit and delete it if it is completem.
 
 ### Code implementation
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_5/Documentation/1.code1.PNG)
@@ -34,21 +34,21 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_5/Documentation/2.code2.PNG)
 
-_**Each function works when mouse is on certain image or out of certain image**_
+_**component.html and component.ts**_
 
 
 ### Output
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_5/Documentation/3.output1.PNG)
 
-**When mouse is out of the image**
+**When there is no added task in the to-do list**
 
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_5/Documentation/3.OUPUT2.PNG)
 
-**When mouse is on the image**
+**When there is an added task in the to-do list**
 
 
 ***
 ## Youtube Video
 ***
 
-[Youtube_Video_Link](https://www.youtube.com/watch?v=tM2GyukJg_4)
+[Youtube_Video_Link](https://www.youtube.com/watch?v=-E-HU-AMspU)
