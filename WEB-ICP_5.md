@@ -14,16 +14,18 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 
 
 ***
-## Task 1
+## Task 
 ***
 
 ### Task Description
+1. To-do application
+2. Countdown Timer
 
 
 ### Workflow
-1. Make a todo list with formmodule.
-2. Make countdown timer getting value from form
-3. We can easily add a task by submit and delete it if it is completem.
+1. Make a todo list with a form module.
+2. Make a countdown timer and to-do list item by getting value from the form
+3. We can easily add a task by submitting and delete it if it is completed.
 
 ### Code implementation
 ![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_5/Documentation/1.code1.PNG)
