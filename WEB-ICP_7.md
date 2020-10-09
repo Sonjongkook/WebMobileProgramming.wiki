@@ -1,4 +1,4 @@
-# WEB ICP_6
+# WEB ICP_7
 
 Instructor: Vijaya Yeruva
 
@@ -18,7 +18,7 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ***
 
 ### Task Description
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/taskdescription.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/Taskdescription.PNG)
 
 ### Workflow
 1. Sign up for edman and foursquare to get client id and client secret number.
@@ -26,31 +26,36 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 3. Get the Venue information from foursquare api by using HttpClient and display info on HTML 
 
 ### Code implementation
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/1.code1.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/code1.PNG)
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/1.code2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/code2.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/code3.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/code4.PNG)
 
 **Using Httpclient and get information from edman api**
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/2.code1.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/2.code2.PNG)
 
 **Using Httpclient and get information from foursquare api**
 
 
 ### Output
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/3.output1.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/output1.PNG)
 
 **Home image**
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/3.output2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/output2.PNG)
 
 **Search recipe and venue page**
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_6/Documentation/3.output3.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/output3.PNG)
 
 **Displaying Search result**
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/output4.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/ouput5.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/ouput6.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/ICP_7/Documentation/output7.PNG)
+
 
 
 ***
