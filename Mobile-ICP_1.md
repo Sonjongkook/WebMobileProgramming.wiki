@@ -25,8 +25,9 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 2. select blank activity.
 3. In Main_activity.xml create button and Edittext to show.
 4. In Mainactivity.java pick XML element out by using findViewById method.
-5. Create function that implements the login.
+5. Create a function that implements the login in Mainactivity.java.
 6. Create a Welcome activity and implements logout functionality. 
+7. Using Intent module connect Mainactivity page with Welcome page.
 
 ## Code implementation
 
