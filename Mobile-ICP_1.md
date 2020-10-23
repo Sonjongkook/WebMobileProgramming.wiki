@@ -1,4 +1,4 @@
-# WEB ICP_8
+# Mobile ICP_1
 
 Instructor: Vijaya Yeruva
 
