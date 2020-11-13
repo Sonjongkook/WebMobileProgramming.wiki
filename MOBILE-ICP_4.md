@@ -17,9 +17,6 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ## Task 
 ***
 
-## Task Description
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/taksdescrip.PNG)
-
 ## Workflow
 1. Create a URL from the requestUrl string and make a GET request to it
 2. Read from the Url Connection and store it as a string(jsonResponse)
@@ -29,28 +26,30 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 6. Create a new intent to view the earthquake URI.Send the intent to launch a new activity
 7. Add internet permission in manifest.xml
 
-## Code implementation
-
-### QueryUtils.java
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/Code1.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/code2.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/code4.PNG)
-
-### EarthquakeActivity.java
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/code5.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/code3.PNG)
+## Task 1
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code1.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/home.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/location.PNG)
 
 
-## Output
+## Task 2
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/photo2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/photo3.PNG)
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/output1.PNG)
+## Task 3
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code3.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/record.PNG)
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP3/documentation/output2.PNG)
+
+## Task 4
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code4.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code5.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/storage.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/storage2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/storage3.PNG)
+
 
 
 
@@ -59,4 +58,4 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ## Youtube Video
 ***
 
-[Youtube_Video_Link](https://www.youtube.com/watch?v=lN4P9FiZMbk)
+[Youtube_Video_Link](https://www.youtube.com/watch?v=11PjqRYAHCU)
