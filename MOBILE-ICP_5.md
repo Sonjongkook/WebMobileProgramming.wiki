@@ -1,4 +1,4 @@
-# Mobile ICP_4
+# Mobile ICP_5
 
 Instructor: Vijaya Yeruva
 
@@ -17,39 +17,56 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ## Task 
 ***
 
-## Task 1
-1. Modify the LocationActivityclass to display the user's current location with a marker on the map
-2. Hint: Use Location service and Geocoder classes to complete the task
-3. Reference: https://developers.google.com/maps/documentation/android-api/current-place-tutorial
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code1.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/home.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/location.PNG)
+## Task desciription
 
 
-## Task 2
-**1. Camera: Modify the CameraActivityclass to capture the image3**
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code2.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/photo2.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/photo3.PNG)
-
-## Task 3
-**1. Audio (microphone): Modify the AudioRecordingActivityclass to record and reply to the audio**
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code3.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/record.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/TaskDescription.PNG)
 
 
-## Task 4
-**1. Storage: Modify the StorageActivityclass to store and display the stored text**
+## SQLite
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code4.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/code5.PNG)
+### Employee
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode1.PNG
+)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode2.PNG
+)
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/storage.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/storage2.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile%20ICP_4/Documentation/storage3.PNG)
+### Employer
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode3.PNG
+)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode4.PNG
+)
+
+### Output
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql1.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql3.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql4.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql5.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql6.PNG)
+
+## Firebase
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebasecode.PNG)
+
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase1.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase1.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase2.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase3.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase4.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase5.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase6.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase7.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase8.PNG)
+
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase9.PNG)
 
 
 
@@ -59,4 +76,4 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ## Youtube Video
 ***
 
-[Youtube_Video_Link](https://www.youtube.com/watch?v=11PjqRYAHCU)
+[Youtube_Video_Link](https://www.youtube.com/watch?v=I60u1pue3dY)
