@@ -1,4 +1,4 @@
-# Mobile ICP_5
+# Mobile ICP_6
 
 Instructor: Vijaya Yeruva
 
@@ -20,54 +20,27 @@ Team Members: Yang,Sandy, Osman,Munia Mohamed
 ## Task description
 
 
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/TaskDescription.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/taskdescrip.PNG)
 
-## SQLite
+## Code implementation
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/code1.PNG)
 
-### Employee
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode1.PNG
-)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode2.PNG
-)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/code2.PNG)
 
-### Employer
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode3.PNG
-)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sqlcode4.PNG
-)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/code3.PNG)
 
-### Output
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql1.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql2.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql3.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql4.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql5.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/sql6.PNG)
-
-## Firebase
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebasecode.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase1.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase2.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase3.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase4.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase5.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase6.PNG)
-
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase7.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase8.PNG)
-![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP5/Documentation/firebase9.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/code4.PNG)
 
 
-
+## Output
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/cap1.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/cap2.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/cap3.PNG)
+![](https://github.com/Sonjongkook/WebMobileProgramming/blob/master/Mobile_ICP6/Documentation/cap4.PNG)
 
 
 ***
 ## Youtube Video
 ***
 
-[Youtube_Video_Link](https://www.youtube.com/watch?v=I60u1pue3dY)
+[Youtube_Video_Link](https://www.youtube.com/watch?v=zNjNQmZGVuk)
